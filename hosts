@@ -1,7 +1,8 @@
 # zh04 内网 hosts
 # 事实源：01-Self/50-隐私与基建/20-网络与安全/zh04.hosts.md
-# 用途：SwitchHosts 本地方案，全部走 Tailscale 直连，绕过阿里云香港公网中转与京东云未接入拦截（JDTP）
-# 更新：2026-12-31 三套方案：prod.zh04 / test.zh04 都在 100.100.10.100，staging.zh04 在 100.100.10.10。
+# 用途：SwitchHosts 远程订阅 https://raw.githubusercontent.com/izhaong/zh04-hosts/main/hosts
+# 全部走 Tailscale 直连。后续映射只改本文件，再同步到该 GitHub 仓库。
+# 更新：2026-12-31 prod.zh04 / test.zh04 都在 100.100.10.100，staging.zh04 在 100.100.10.10。
 #
 # 【格式约束】本文件后缀是 .md 只为能在 Obsidian 内编辑，内容必须始终是合法 hosts：
 # 每一行要么以 # 开头，要么是「IP 域名」映射。hosts 的注释符与 markdown 标题符恰好都是 #，
